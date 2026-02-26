@@ -30,12 +30,20 @@ This is a full-stack food ordering web application built using the MERN stack (M
 △ Task 1 - Figure out the authentication issues (For full-stack and back-end only)
 - Login: Return 401 Unauthorized if credentials are incorrect (currently returns 200 OK).
 - Registration: Return 401 Unauthorized if the user already exists (currently returns 200 OK).
+-> it's working, note: we need a .env file with JWT_SECRET declared.
 
 △ Task 2 - UI Enhancement (For front-end)
 - Add a zoom-in effect on hover for each menu image.
+-> done
 
 △ Task 3 - Order UI Fix (For front-end)
 - Ensure the “-” (minus) icon in the order section maintains a consistent position when the user interacts with it (e.g., when quantity changes).
+
+Note: Images are saved like `${Date.now()}${file.originalname}` "1719814204695food_2.png", but the model has "food_2.png" in the database. So this was probably a migration or a mismatch. For this time, I will rename all images without the timestamp to avoid this issue and proceed with this task.
+
+
+
+
 
 2. **Commit Your Changes**:
 - Make sure you commit your changes regularly:
@@ -54,6 +62,11 @@ This is a full-stack food ordering web application built using the MERN stack (M
   30 ~ 45 mins
 
 
+
+Test credentials:
 alvarotala@gmail.com
+alvarotala2@gmail.com
+alvarotala3@gmail.com
+alvarotala4@gmail.com
 asda3hjbhjJKNB
 
